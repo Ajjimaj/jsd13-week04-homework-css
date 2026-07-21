@@ -1,0 +1,63 @@
+/* reset sizing */
+* {
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+  margin: 0;
+  padding: 40px 20px;
+  background-color: #f6f6f6;
+
+  /* set container center */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+/* main content */
+.container {
+  max-width: 700px;
+  width: 100%;
+  text-align: left;
+  background: #fdfbfb;
+  border: 2px solid black;
+}
+
+/* title */
+.container h1 {
+  margin: 0px 20px;
+  font-size: 64px;
+  /* lock ไม่ให้หัวข้อล้นออกจากกล่องเมื่อบีบจอ */
+  overflow-wrap: break-word;
+  word-break: break-word;
+}
+
+/* description */
+.container p {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.4;
+  margin: 5px 20px 25px;
+}
+
+.container p span {
+  display: block;
+}
+
+@media (max-width: 600px) {
+  .container p span {
+    display: inline;
+  }
+}
+
+/* img */
+.container img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
