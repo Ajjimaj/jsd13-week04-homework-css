@@ -1,0 +1,73 @@
+/* 1. Global Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f6f6f6;
+  padding: 40px 20px;
+
+  /* set container: center */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* set layout left + right */
+.container {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  max-width: 1000px;
+  width: 100%;
+  background-color: rgb(247, 247, 248);
+  padding: 40px;
+  border: 16px;
+}
+
+/* แบ่งพื้นที่ให้สองกล่องเท่า ๆ กัน */
+.box-a,
+.box-b {
+  flex: 1;
+}
+
+/* จัด content ไม่ให้ล้นกล่อง */
+.box-a img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  display: block;
+  border-radius: 12px;
+  box-shadow: 16px 16px rgb(0, 116, 185);
+}
+
+.box-b h2 {
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.5;
+  margin-bottom: 16px;
+  color: #111111;
+}
+
+.box-b p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: black;
+  margin-bottom: 24px;
+}
+
+/* modify button */
+.box-b a {
+  display: inline-block;
+  padding: 12px 24px;
+  background-color: rgb(128, 185, 220);
+  color: black;
+  font-weight: 600;
+  border: 2px solid black;
+  border-radius: 10px;
+  box-shadow: 6px 6px black;
+  text-decoration: none;
+}
