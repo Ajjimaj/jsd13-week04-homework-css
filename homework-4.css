@@ -4,3 +4,150 @@
   padding: 0;
   box-sizing: border-box;
 }
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f6f6f6;
+  padding: 40px 20px;
+}
+
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.headline {
+  margin-bottom: 40px;
+}
+
+.headline p {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: black;
+  margin-bottom: 8px;
+}
+
+.headline h2 {
+  font-size: 32px;
+  font-weight: 800;
+  max-width: 650px;
+  line-height: 1.2;
+}
+
+.card-container {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+.card-a,
+.card-b,
+.card-c {
+  flex: 1;
+}
+
+.card-a h2,
+.card-b h2,
+.card-c h2 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.subtitle {
+  font-size: 13px;
+  color: black;
+  margin-bottom: 25px;
+  min-height: 40px;
+  line-height: 1.4;
+}
+
+.stat-group {
+  margin-bottom: 25px;
+}
+
+.stat-group p {
+  font-size: 13px;
+  font-weight: 600;
+  color: black;
+  margin-top: 8px;
+  line-height: 1.3;
+}
+
+.alumni-label {
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+/* SPECIFIC CARD NUMBER STYLES */
+
+.number {
+  display: inline-block;
+  font-weight: 800;
+  border-radius: 16px;
+}
+
+/* --- Card A: Breadth --- */
+.card-a .number {
+  background-color: rgb(0, 116, 185);
+  color: #ffffff;
+  font-size: 40px;
+  padding: 10px 20px;
+}
+
+/* --- Card B: Depth --- */
+.card-b .number {
+  background-color: rgb(50, 179, 77);
+  color: #0d1b2a;
+  font-size: 40px;
+  padding: 10px 22px;
+}
+
+/* --- Card C: Durability --- */
+.card-c .number {
+  background-color: rgb(254, 191, 0);
+  color: black;
+  font-size: 26px;
+  padding: 8px 14px;
+}
+
+/* DURABILITY HORIZONTAL LAYOUT */
+.stat-row {
+  display: flex;
+  gap: 10px;
+}
+
+.stat-group-mini {
+  flex: 1;
+}
+
+.stat-group-mini .number {
+  width: 100%;
+  text-align: center;
+}
+
+.stat-group-mini p {
+  font-size: 11px;
+  font-weight: 600;
+  margin-top: 8px;
+  line-height: 1.3;
+}
+
+/* BUTTON STYLE */
+.card-a a {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px 20px;
+  border: 2px solid #000000;
+  border-radius: 10px;
+  background-color: #ffffff;
+  color: #000000;
+  font-weight: 700;
+  font-size: 13px;
+  text-decoration: none;
+  box-shadow: 3px 3px 0px #000000;
+  transition: all 0.1s ease;
+}

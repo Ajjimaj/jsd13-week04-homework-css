@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Exercise 4</title>
     <link rel="stylesheet" href="homework-4.css" />
+
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -23,53 +24,79 @@
       </section>
 
       <!-- section 1: Breadth -->
-      <section class="card-a">
-        <div>
-          <h2>Breadth</h2>
-          <p>Our annual and cumulative volume of graduates around the world</p>
-          <div>157,248</div>
-          <div>graduates across 17 countries since launching in 2015</div>
-          <div>487,469</div>
-          <div>family members indirectly supported</div>
-        </div>
-      </section>
+      <div class="card-container">
+        <section class="card-a">
+          <div>
+            <h2>Breadth</h2>
+            <p class="subtitle">
+              Our annual and cumulative volume of graduates around the world
+            </p>
 
-      <!-- section 2: Depth-->
-      <section class="card-b">
-        <div>
-          <h2>Depth</h2>
-          <div>
-            Our employment and income outcomes within 3 and
-            <span>6 months of program completion</span>
-          </div>
-          <div>82%</div>
-          <div>
-            of graduates placed in jobs within six months
-            <span>of program completion (73% at three months)</span>
-          </div>
-          <div>$1.5 billion</div>
-          <div>
-            in cumulative wages earned by graduates <span>since 2015</span>
-          </div>
-        </div>
-      </section>
+            <div class="stat-group">
+              <div class="number">157,248</div>
+              <p>graduates across 17 countries since launching in 2015</p>
+            </div>
 
-      <!-- section 3: Durability -->
-      <section class="card-c">
-        <div>
-          <h2>Durability</h2>
-          <div>
-            Sustained employment, income, and well-being outcomes over time.
+            <div class="stat-group">
+              <div class="number">487,469</div>
+              <p>family members indirectly supported</p>
+              <a href="#">More impact &#10132;</a>
+            </div>
           </div>
-          <div>Our alumni 2-5 years after graduation:</div>
-          <div>76%</div>
-          <div>continue to be employed</div>
-          <div>80%</div>
-          <div>can meet daily needs</div>
-          <div>73%</div>
-          <div>attaining a living wage or above</div>
-        </div>
-      </section>
+        </section>
+
+        <!-- section 2: Depth-->
+        <section class="card-b">
+          <div>
+            <h2>Depth</h2>
+            <p class="subtitle">
+              Our employment and income outcomes within 3 and
+              <span>6 months of program completion</span>
+            </p>
+
+            <div class="stat-group">
+              <div class="number">82%</div>
+              <p>
+                of graduates placed in jobs within six months
+                <span>of program completion (73% at three months)</span>
+              </p>
+            </div>
+
+            <div class="stat-group">
+              <div class="number">$1.5 billion</div>
+              <p>
+                in cumulative wages earned by graduates <span>since 2015</span>
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- section 3: Durability -->
+        <section class="card-c">
+          <div>
+            <h2>Durability</h2>
+            <p class="subtitle">
+              Sustained employment, income, and well-being outcomes over time.
+            </p>
+            <p class="alumni-label">Our alumni 2-5 years after graduation:</p>
+
+            <div class="stat-group-mini">
+              <div class="number">76%</div>
+              <p>continue to be employed</p>
+            </div>
+
+            <div class="stat-group-mini">
+              <div class="number">80%</div>
+              <p>can meet daily needs</p>
+            </div>
+
+            <div class="stat-group-mini">
+              <div class="number">73%</div>
+              <p>attaining a living wage or above</p>
+            </div>
+          </div>
+        </section>
+      </div>
     </main>
   </body>
 </html>
